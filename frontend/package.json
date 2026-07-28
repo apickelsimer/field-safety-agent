@@ -1,0 +1,46 @@
+{
+  "name": "gcp-field-workforce-safety",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:skip-typescript": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@a2ui/lit": "^0.10.2",
+    "@a2ui/markdown-it": "^0.1.0",
+    "@a2ui/web_core": "^0.10.5",
+    "@cloudscape-design/components": "3.0.474",
+    "@cloudscape-design/global-styles": "1.0.20",
+    "@headlessui/react": "1.7.17",
+    "@lit-labs/signals": "^0.3.0",
+    "@lit/context": "^1.1.6",
+    "@tabler/icons-react": "2.32.0",
+    "@types/leaflet": "1.9.16",
+    "@vitejs/plugin-react-swc": "3.3.2",
+    "leaflet": "1.9.4",
+    "lit": "^3.3.3",
+    "nanoid": "^5.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-leaflet": "4.2.1",
+    "react-router-dom": "6.21.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "0.5.9",
+    "@types/node": "20.11.30",
+    "@types/react": "18.2.15",
+    "@types/react-dom": "18.2.7",
+    "@typescript-eslint/eslint-plugin": "6.21.0",
+    "@typescript-eslint/parser": "6.21.0",
+    "@vitejs/plugin-react": "4.3.1",
+    "autoprefixer": "10.4.14",
+    "postcss": "8.4.31",
+    "tailwindcss": "3.3.3",
+    "typescript": "5.0.2",
+    "vite": "6.3.5"
+  }
+}

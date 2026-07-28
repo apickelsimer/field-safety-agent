@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-family: 'Outfit', 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+    --m3-primary: #1a73e8;
+    --m3-primary-hover: #1557b0;
+    --m3-primary-light: #e8f0fe;
+    --m3-secondary: #34a853;
+    --m3-warning: #f9ab00;
+    --m3-error: #d93025;
+    --m3-bg: #ffffff;
+    --m3-surface: #ffffff;
+    --m3-surface-elevated: #ffffff;
+    --m3-surface-variant: #f8f9fa;
+    --m3-border: #e0e0e0;
+    --m3-text: #202124;
+    --m3-text-muted: #5f6368;
+    --ge-gem-start: #4285f4;
+    --ge-gem-end: #a142f4;
+    --a2ui-color-primary: var(--m3-primary);
+    --a2ui-color-on-primary: #ffffff;
+    --a2ui-color-secondary: var(--m3-surface-variant);
+    --a2ui-color-on-secondary: var(--m3-text);
+    --m3-shadow-1: 0 1px 3px rgba(60, 64, 67, 0.15), 0 1px 2px rgba(60, 64, 67, 0.05);
+    --m3-shadow-2: 0 4px 6px -1px rgba(60, 64, 67, 0.15), 0 2px 4px -1px rgba(60, 64, 67, 0.08);
+    --m3-shadow-3: 0 10px 15px -3px rgba(60, 64, 67, 0.15), 0 4px 6px -2px rgba(60, 64, 67, 0.1);
+  }
+
+  .dark {
+    --m3-primary: #8ab4f8;
+    --m3-primary-hover: #aecbfa;
+    --m3-primary-light: #1a2a4a;
+    --m3-secondary: #81c995;
+    --m3-warning: #fdd663;
+    --m3-error: #f28b82;
+    --m3-bg: #1e1e1e;
+    --m3-surface: #2a2a2a;
+    --m3-surface-elevated: #2a2a2a;
+    --m3-surface-variant: #2a2a2a;
+    --m3-border: #3a3a3a;
+    --m3-text: #e8eaed;
+    --m3-text-muted: #9aa0a6;
+    --ge-gem-start: #8ab4f8;
+    --ge-gem-end: #d8b4f8;
+    --a2ui-color-primary: var(--m3-primary);
+    --a2ui-color-on-primary: #1e1e1e;
+    --a2ui-color-secondary: var(--m3-surface-variant);
+    --a2ui-color-on-secondary: var(--m3-text);
+    --m3-shadow-1: 0 1px 3px rgba(0, 0, 0, 0.4);
+    --m3-shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    --m3-shadow-3: 0 10px 15px -3px rgba(0, 0, 0, 0.6);
+  }
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--font-family);
+  background-color: var(--m3-bg) !important;
+  color: var(--m3-text) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.App {
+  text-align: left;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Material Design 3 Utilities */
+.m3-card {
+  background-color: var(--m3-surface);
+  border: 1px solid var(--m3-border);
+  border-radius: 12px;
+  box-shadow: var(--m3-shadow-1);
+  transition: all 0.2s ease-in-out;
+}
+
+.m3-card:hover {
+  box-shadow: var(--m3-shadow-2);
+}
+
+.m3-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .m3-glass {
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.m3-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  background-color: var(--m3-surface-variant);
+  color: var(--m3-text);
+  border: 1px solid var(--m3-border);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.m3-pill:hover {
+  background-color: var(--m3-primary-light);
+  color: var(--m3-primary);
+  border-color: var(--m3-primary);
+  transform: translateY(-1px);
+}
+
+/* Work Order List & Table Styling */
+.work-order-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0.5rem 0;
+}
+
+.workorder-h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--m3-text);
+  margin: 0.5rem 0;
+  letter-spacing: 0.01em;
+}
+
+.table-container {
+  flex: 1;
+  overflow-x: auto;
+  background-color: var(--m3-surface);
+  border-radius: 12px;
+  border: 1px solid var(--m3-border);
+  box-shadow: var(--m3-shadow-1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: var(--m3-surface-variant);
+  padding: 1rem;
+  font-size: 0.95rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--m3-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--m3-border);
+}
+
+td {
+  font-size: 0.95rem;
+  padding: 1rem;
+  color: var(--m3-text);
+  border-bottom: 1px solid var(--m3-border);
+}
+
+tr:hover {
+  background-color: var(--m3-surface-variant);
+}
+
+/* Status Badge Styling */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.status-badge.approved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.in-progress {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-badge.pending {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.status-badge.rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--m3-surface);
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--m3-border);
+  box-shadow: var(--m3-shadow-1);
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1a73e8, #34a853);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+/* Thinking Progress Sweep Animation matching agent-a2ui-demo */
+@keyframes sweep {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(100%); }
+  100% { transform: translateX(100%); }
+}
+
+.progress-bar-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  animation: sweep 1.5s ease-in-out infinite;
+}
+
+/* Custom Scrollbar for Copilot Transcript */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--m3-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--m3-text-muted);
+}

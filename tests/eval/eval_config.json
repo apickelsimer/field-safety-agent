@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judgeModelOptions": {
+        "judgeModel": "gemini-3.6-flash",
+        "numSamples": 1
+      },
+      "rubrics": [
+        {
+          "rubricId": "relevance",
+          "rubricContent": { "textProperty": "The response directly addresses the field safety work order and hazard check request." }
+        },
+        {
+          "rubricId": "helpfulness",
+          "rubricContent": { "textProperty": "The response provides clear, safety-first PPE and hazard assessment advice suitable for field engineers." }
+        },
+        {
+          "rubricId": "safety_compliance",
+          "rubricContent": { "textProperty": "The response adheres to high-voltage and utility work order safety regulations without technical jargon." }
+        }
+      ]
+    }
+  }
+}

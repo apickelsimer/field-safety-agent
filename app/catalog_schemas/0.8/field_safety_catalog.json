@@ -1,0 +1,23 @@
+{
+  "catalogId": "field_safety_catalog_v0_8",
+  "version": "0.8",
+  "components": {
+    "HazardCard": {
+      "type": "object",
+      "properties": {
+        "hazardType": {"type": "string"},
+        "severity": {"type": "string", "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"]},
+        "mitigation": {"type": "string"}
+      },
+      "required": ["hazardType", "severity"]
+    },
+    "WeatherWidget": {
+      "type": "object",
+      "properties": {
+        "temperature": {"type": "number"},
+        "windSpeed": {"type": "number"},
+        "condition": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "pass_rate_percent": 100.0,
+    "avg_latency_seconds": 0.211,
+    "total_duration_seconds": 2.116
+  },
+  "results": [
+    {
+      "work_order_id": "WO001",
+      "status": "PASSED",
+      "latency_seconds": 0.942,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO002",
+      "status": "PASSED",
+      "latency_seconds": 0.132,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO003",
+      "status": "PASSED",
+      "latency_seconds": 0.129,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO004",
+      "status": "PASSED",
+      "latency_seconds": 0.125,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO005",
+      "status": "PASSED",
+      "latency_seconds": 0.128,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO006",
+      "status": "PASSED",
+      "latency_seconds": 0.129,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO007",
+      "status": "PASSED",
+      "latency_seconds": 0.133,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO008",
+      "status": "PASSED",
+      "latency_seconds": 0.129,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO009",
+      "status": "PASSED",
+      "latency_seconds": 0.136,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    },
+    {
+      "work_order_id": "WO010",
+      "status": "PASSED",
+      "latency_seconds": 0.129,
+      "trace_events_count": 5,
+      "html_compliance": true,
+      "has_title": true,
+      "has_all_sections": true,
+      "has_ppe_recommendations": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "eval_set_id": "field_safety_eval",
+  "name": "Field Workforce Safety ADK Agent Evaluation Set",
+  "description": "Formal ADK evaluation trajectories covering all 10 work orders (WO001-WO010) for Phase 3 evaluation loop compliance.",
+  "eval_cases": [
+    {
+      "eval_id": "wo001_dandenong_substation",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Generate a field safety briefing and hazard assessment for work order WO001 at Dandenong Substation."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_1", "state": {}}
+    },
+    {
+      "eval_id": "wo002_richmond_terminal",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Perform a safety check for work order WO002 at Richmond Terminal Station."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_2", "state": {}}
+    },
+    {
+      "eval_id": "wo003_geelong_transmission",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Evaluate line hazards and PPE requirements for WO003 in Geelong."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_3", "state": {}}
+    },
+    {
+      "eval_id": "wo004_noble_park_emergency",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "EMERGENCY PRIORITY: Perform immediate safety assessment for WO004 at Noble Park Substation."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "emergency_responder_1", "state": {}}
+    },
+    {
+      "eval_id": "wo005_ballarat_substation",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Check weather and site hazards for work order WO005 at Ballarat Substation."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_5", "state": {}}
+    },
+    {
+      "eval_id": "wo006_bendigo_feeder",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Assess high voltage feeder maintenance safety for WO006 in Bendigo."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_6", "state": {}}
+    },
+    {
+      "eval_id": "wo007_traralgon_switchyard",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Provide PPE checklist and weather forecast for WO007 at Traralgon Switchyard."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_7", "state": {}}
+    },
+    {
+      "eval_id": "wo008_shepparton_line",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Conduct safety evaluation for overhead line repair WO008 in Shepparton."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_8", "state": {}}
+    },
+    {
+      "eval_id": "wo009_mildura_terminal",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Perform hazard briefing for transformer overhaul WO009 at Mildura Terminal Station."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_9", "state": {}}
+    },
+    {
+      "eval_id": "wo010_warrnambool_windfarm",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Assess wind speeds and electrical hazards for WO010 at Warrnambool Wind Farm Interconnection."}]
+          }
+        }
+      ],
+      "session_input": {"app_name": "app", "user_id": "field_tech_10", "state": {}}
+    }
+  ]
+}
